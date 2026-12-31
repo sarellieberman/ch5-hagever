@@ -2,6 +2,8 @@
 
 BIU Agentic AI Security Hackathon 2026 · team code 10
 
+> **About this copy.** This is a team member's copy of the team repository, [agentic-ai-security-biu-2026/ch5-hagever](https://github.com/agentic-ai-security-biu-2026/ch5-hagever). It adds one folder that the team repository does not have: [`research/multimodal-study/`](research/multimodal-study/), a side study on what happens to these layers when the agent's model can read images.
+
 | | |
 | --- | --- |
 | **Team** | Hagever |
